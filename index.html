@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>André Pacheco Advocacia | Direito Canábico em Brasília</title>
+<meta name="description" content="Orientação jurídica especializada para acesso legal ao tratamento com cannabis medicinal: Habeas Corpus preventivo, autocultivo, importação e associações. Brasília - DF.">
+<meta property="og:title" content="André Pacheco Advocacia | Direito Canábico">
+<meta property="og:description" content="Acesso legal ao tratamento com cannabis, com segurança jurídica e orientação especializada.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero-portrait.png">
+<meta name="theme-color" content="#1f311b">
+<link rel="icon" href="assets/logo-badge.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lato:wght@400;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#1f311b; --verde-2:#1d2d1a; --verde-3:#194139; --verde-claro:#65965a;
+  --dourado:#c59a4b; --dourado-claro:#ffca68; --dourado-texto:#8d6d34;
+  --creme:#f6f5f0; --off:#fffff7; --texto:#262628; --cinza:#f5f5f5;
+  --serif:"Libre Baskerville", Georgia, serif;
+  --sans:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --lato:"Lato", var(--sans);
+  --marca:"Geomanist", var(--sans);
+  --sombra:0 4px 8px rgba(0,0,0,.1);
+  --wrap:1224px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;font-family:var(--sans);color:var(--texto);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.5}
+img{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:700}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+.eyebrow{font-size:16px;line-height:1;margin-bottom:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:200px;
+  background:var(--dourado);color:#fff;font:700 20px/24px var(--lato);padding:16px 32px;min-width:288px;
+  text-decoration:none;cursor:pointer;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--dourado-claro);outline-offset:3px}
+.btn--escuro{background:var(--verde-2)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.so-mobile{display:none}
+
+/* ---------- Top bar ---------- */
+.topbar{background:var(--verde);color:#fff;font-size:12px;line-height:18px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.topbar__info{display:flex;align-items:center;gap:16px}
+.topbar__info a,.topbar__info span{display:flex;align-items:center;gap:8px;text-decoration:none}
+.topbar__sep{width:1px;height:40px;background:rgba(255,255,255,.4)}
+.topbar__social{display:flex;gap:24px}
+.topbar__social a{display:block;opacity:.95}
+.topbar img{width:16px;height:16px}
+
+/* ---------- Header / nav ---------- */
+.header{position:absolute;left:0;right:0;top:56px;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:200px;height:88px;padding:0 32px}
+.nav__logo img{width:159px;height:40px}
+.nav__links{display:flex;gap:0;list-style:none;margin:0;padding:0;flex:1;justify-content:space-around;max-width:640px;margin-left:80px}
+.nav__links a{text-decoration:none;color:var(--texto);font-size:16px;line-height:19.2px;padding:8px 4px}
+.nav__links a:hover{color:var(--dourado-texto)}
+.nav .btn{font:700 16px/24px var(--sans);padding:8px 24px;min-width:0}
+.nav__toggle{display:none}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;background:var(--verde);color:#fff;min-height:878px;overflow:hidden;margin-top:-1px}
+.hero__img{position:absolute;right:0;top:88px;bottom:0;width:calc(100% - 151px);object-fit:cover;object-position:left top}
+.hero::before{content:"";position:absolute;left:0;top:88px;bottom:0;width:64%;background:linear-gradient(to right,var(--verde),rgba(31,49,27,0));z-index:1}
+.hero .wrap{position:relative;z-index:2;padding-top:277px;padding-bottom:120px}
+.marca{display:flex;align-items:center;gap:24px;margin-bottom:24px}
+.marca img{width:64px;height:64px}
+.marca__nome{font:500 24px/24px var(--marca);display:block;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.8);width:163px}
+.marca__sub{font:300 16px/24px var(--marca);letter-spacing:8.96px;display:block;margin-top:8px}
+.hero h1{font:400 40px/48px var(--serif);font-weight:700;max-width:728px}
+.hero h1 em{font-style:normal;color:var(--dourado-claro)}
+.hero__sub{font:400 20px/30px var(--lato);max-width:628px;margin:24px 0 40px}
+.hero__sub strong{font-weight:700}
+
+/* ---------- Cenário ---------- */
+.cenario{position:relative;background:var(--creme);color:var(--verde);overflow:hidden}
+.cenario__img{position:absolute;right:0;top:0;height:100%;width:50%;object-fit:cover;object-position:right center}
+.cenario::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:358px;background:linear-gradient(to right,var(--creme),rgba(246,245,240,0))}
+.cenario .wrap{position:relative;z-index:1;padding:80px 0 88px}
+.cenario h2{font:700 40px/1.24 var(--serif);max-width:600px;margin-bottom:32px}
+.cenario__txt{max-width:600px;font-size:16px;line-height:24px}
+.cenario__txt p+p{margin-top:24px}
+
+/* ---------- Formas de acesso ---------- */
+.formas{padding:80px 0;text-align:center;color:var(--verde)}
+.formas h2{font:700 32px/38.4px var(--serif)}
+.formas__intro{margin:16px auto 40px;max-width:648px}
+.cards4{display:grid;grid-template-columns:repeat(4,236px);gap:40px;justify-content:center}
+.forma{border-radius:8px;overflow:hidden;box-shadow:var(--sombra);background:var(--verde);text-align:center}
+.forma__img{position:relative;height:300px}
+.forma__img img{width:100%;height:100%;object-fit:cover}
+.forma__img::after{content:"";position:absolute;left:0;right:0;bottom:0;height:100px;background:linear-gradient(180deg,rgba(31,49,27,0),rgba(31,49,27,.8));backdrop-filter:blur(2px)}
+.forma h3{position:absolute;left:24px;bottom:16px;z-index:1;display:flex;align-items:center;gap:8px;color:#fff;font:600 24px/28.8px var(--sans);text-shadow:0 0 12px rgba(0,0,0,.3)}
+.forma h3::before{content:"";width:8px;height:29px;background:var(--dourado)}
+.forma p{color:var(--off);font-size:16px;line-height:24px;padding:24px 16px;min-height:120px}
+.formas .btn{margin-top:40px}
+
+/* ---------- Associações (mobile no Figma) ---------- */
+.assoc{padding:40px 0;text-align:center}
+.assoc h2{font:700 24px/28.8px var(--serif);color:var(--texto)}
+.assoc p{font:400 14px/21px var(--lato);margin:16px auto 32px;max-width:354px}
+.assoc__logos{display:flex;justify-content:space-between;align-items:center;max-width:354px;margin:0 auto}
+.assoc__logos li{list-style:none;width:70px;height:36px;display:flex;align-items:center;justify-content:center;background:#fff}
+.assoc__logos img{max-height:100%;max-width:54px;object-fit:contain}
+.assoc__logos{padding:0}
+
+/* ---------- Dores ---------- */
+.dores{position:relative;color:#fff;text-align:center;overflow:hidden;background:#2c2a20}
+.dores__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;transform:scaleX(-1)}
+.dores::before{content:"";position:absolute;inset:0;background:rgba(31,49,27,.2);mix-blend-mode:multiply}
+.dores::after{content:"";position:absolute;left:0;right:0;top:0;height:211px;background:linear-gradient(to bottom,rgba(31,49,27,.5) 40%,rgba(31,49,27,0));mix-blend-mode:multiply}
+.dores .wrap{position:relative;z-index:1;padding:73px 0 72px}
+.dores h2{font:700 32px/1.24 var(--serif);text-shadow:0 0 32px rgba(0,0,0,.5);margin-bottom:16px}
+.dores__intro{max-width:746px;margin:0 auto 48px;text-shadow:0 0 32px rgba(0,0,0,.5)}
+.dores__cards{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin:0;padding:0;list-style:none}
+.dores__cards li{background:var(--cinza);color:var(--verde);border-radius:6px;font-weight:600;min-height:124px;
+  display:flex;align-items:center;justify-content:center;padding:20px 24px 32px;box-shadow:inset 0 -12px 0 var(--dourado)}
+.dores__nota{max-width:658px;margin:40px auto 0;border:1px solid #fff;background:rgba(255,255,255,.1);border-radius:16px;padding:24px;
+  font-weight:600;text-shadow:0 0 32px rgba(0,0,0,.5)}
+.dores__nota strong{font-weight:800;color:var(--dourado-claro)}
+
+/* ---------- Benefícios HC ---------- */
+.hc{position:relative;background:var(--creme);color:var(--verde);overflow:hidden}
+.hc__img{position:absolute;right:0;top:0;height:100%;width:43.5%;object-fit:cover;object-position:left center}
+.hc .wrap{position:relative;z-index:1;padding:75px 0 72px}
+.hc__col{max-width:648px}
+.hc .eyebrow{margin-bottom:24px}
+.hc h2{font:700 40px/48px var(--serif)}
+.hc__intro{font-size:20px;line-height:30px;margin:16px 0 40px;max-width:600px}
+.hc__lista{display:grid;gap:24px;margin:0 0 40px;padding:0;list-style:none}
+.beneficio{display:flex;gap:24px;align-items:center;background:#fff;border-radius:16px;padding:24px;box-shadow:var(--sombra);color:var(--texto)}
+.beneficio img{width:64px;height:64px;flex:none}
+.beneficio h3{font:600 20px/24px var(--sans);margin-bottom:8px}
+.beneficio p{font-size:14px;line-height:21px}
+
+/* ---------- Quem sou ---------- */
+.quem{position:relative;background:var(--verde-2);color:var(--off);overflow:hidden}
+.quem__img{position:absolute;right:0;top:0;height:100%;width:72.5%;object-fit:cover;object-position:left top}
+.quem::before{content:"";position:absolute;top:0;bottom:0;left:0;width:43.8%;background:var(--verde-2);z-index:1}
+.quem::after{content:"";position:absolute;top:0;bottom:0;left:43.8%;width:288px;background:linear-gradient(to right,var(--verde-2) 3.4%,rgba(29,45,26,0));z-index:1}
+.quem .wrap{position:relative;z-index:2;padding:80px 0}
+.quem__col{max-width:624px}
+.quem__oi{font-size:14px;line-height:21px}
+.quem h2{font:400 40px/1.24 var(--serif);padding-bottom:8px;border-bottom:1px solid rgba(255,255,247,.4);max-width:600px;margin-bottom:16px}
+.quem__txt p+p{margin-top:24px}
+.quem__txt strong{color:var(--dourado-claro)}
+.chips{display:flex;flex-wrap:wrap;gap:24px;margin:32px 0 0;padding:0;list-style:none}
+.chips li{background:rgba(255,255,247,.1);border-radius:200px;padding:4px 8px;font:500 14px/1.2 var(--sans)}
+
+/* ---------- Serviços ---------- */
+.servicos{background:var(--creme);padding:72px 0;text-align:center}
+.servicos h2{font:700 40px/48px var(--serif);color:var(--texto)}
+.servicos__intro{font-size:20px;line-height:30px;max-width:743px;margin:16px auto 40px}
+.servicos__grid{display:grid;grid-template-columns:repeat(2,495px);gap:40px 40px;justify-content:center;margin:0;padding:0;list-style:none}
+.servico{position:relative;overflow:hidden;background:#fff;border-radius:8px;box-shadow:var(--sombra);text-align:left;padding:24px 24px 32px;min-height:191px}
+.servico__wm{position:absolute;right:0;top:0;height:100%;width:auto;pointer-events:none}
+.servico__ic{width:48px;height:48px;border-radius:8px;border:1px solid var(--verde-claro);display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(225deg,var(--verde),var(--verde-claro));margin-bottom:16px;position:relative}
+.servico__ic img{width:24px;height:24px}
+.servico h3{font:700 24px/28.8px var(--serif);color:var(--texto);position:relative}
+.servico p{font-size:14px;line-height:21px;max-width:347px;margin-top:8px;position:relative}
+.checks{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;max-width:1030px;margin:40px auto;padding:24px 0 0;border-top:2px solid #e3e1da;list-style:none}
+.checks li{display:flex;align-items:center;gap:8px;font:700 14px/16.8px var(--serif);color:var(--verde)}
+.checks img{width:24px;height:24px}
+
+/* ---------- Atendimento ---------- */
+.atend{position:relative;color:#fff;overflow:hidden;background:var(--verde)}
+.atend__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center}
+.atend::before{content:"";position:absolute;inset:0;background:rgba(31,49,27,.7);mix-blend-mode:multiply}
+.atend::after{content:"";position:absolute;left:0;right:0;top:0;height:364px;background:linear-gradient(to bottom,rgba(38,38,40,.6),rgba(38,38,40,0) 96%);mix-blend-mode:multiply}
+.atend .wrap{position:relative;z-index:1;padding:80px 0;text-align:center;max-width:700px}
+.atend .eyebrow{font-size:14px;margin-bottom:8px}
+.atend h2{font:700 32px/1.24 var(--serif)}
+.atend__intro{margin:16px 0 40px}
+.passos{display:grid;gap:24px;margin:0 0 48px;padding:0;list-style:none;text-align:left}
+.passo{position:relative;margin-left:32px;display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center;min-height:116px;
+  padding:16px 24px 16px 56px;border:1px solid #fff;border-radius:24px;background:rgba(255,255,255,.2);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.passo__n{position:absolute;left:-32px;top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:8px;background:var(--dourado);
+  display:flex;align-items:center;justify-content:center;font:400 24px/1 var(--serif)}
+.passo h3{font:700 20px/24px var(--serif);text-shadow:0 0 16px rgba(0,0,0,.6)}
+.passo p{font:400 14px/21px var(--lato);padding-left:32px;border-left:1px solid rgba(255,255,255,.6);text-shadow:0 0 16px rgba(0,0,0,.6)}
+
+/* ---------- Ética ---------- */
+.etica{position:relative;background:var(--creme);overflow:hidden;text-align:center;color:var(--texto)}
+.etica__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:rotate(180deg);pointer-events:none}
+.etica .wrap{position:relative;padding:80px 0}
+.etica__eyebrow{font:400 16px/24px var(--lato)}
+.etica h2{font:400 40px/1.2 var(--serif);margin:8px 0 16px}
+.etica__intro{font:400 16px/24px var(--lato);max-width:600px;margin:0 auto 40px}
+.etica__grid{display:grid;grid-template-columns:repeat(3,328px);gap:40px;justify-content:center;margin:0;padding:0;list-style:none}
+.valor{position:relative;background:var(--verde);color:#fff;border-radius:8px;padding:56px 24px 32px;margin-top:40px}
+.valor img{position:absolute;left:50%;top:-40px;transform:translateX(-50%);width:80px;height:80px}
+.valor h3{font:400 20px/1.24 var(--serif);margin-bottom:16px;min-height:50px;display:flex;align-items:center;justify-content:center}
+.valor p{font-size:14px;line-height:21px}
+
+/* ---------- Depoimentos ---------- */
+.depo{position:relative;color:#fff;text-align:center;overflow:hidden;background:var(--verde-3)}
+.depo[hidden]{display:none}
+
+/* ---------- CTA final ---------- */
+.cta{position:relative;background:var(--verde);color:#fff;overflow:hidden;min-height:400px}
+.cta__img{position:absolute;right:0;top:0;height:100%;width:51.2%;object-fit:cover;object-position:left center}
+.cta::after{content:"";position:absolute;top:0;bottom:0;left:48.8%;width:452px;background:linear-gradient(to right,var(--verde),rgba(31,49,27,0) 94%)}
+.cta .wrap{position:relative;z-index:1;padding:68px 0}
+.cta h2{font:400 40px/1.2 var(--serif);max-width:496px}
+.cta p{font:400 16px/24px var(--lato);max-width:496px;margin:24px 0 40px}
+.cta .btn{min-width:0}
+
+/* ---------- FAQ ---------- */
+.faq{padding:80px 0;background:#fff}
+.faq .wrap{max-width:808px}
+.faq h2{font:400 40px/1.2 var(--serif);text-align:center;margin-bottom:40px}
+.faq details{border-bottom:1px solid #e5e5e5;padding:12px 0 20px}
+.faq details+details{padding-top:24px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:24px;
+  font:700 16px/1.3 var(--lato);color:var(--dourado-texto)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:24px;height:24px;background:url(assets/ic-plus.svg) center/24px no-repeat}
+.faq details[open] summary::after{background-image:url(assets/ic-minus.svg)}
+.faq details p{font-size:14px;line-height:21px;margin-top:16px}
+
+/* ---------- Footer ---------- */
+.footer{background:var(--verde);color:#fff;padding:48px 0 0}
+.footer__grid{display:grid;grid-template-columns:520px 416px 1fr;padding-bottom:56px}
+.footer .marca{margin:0}
+.footer h3{font:700 20px/24px var(--sans);margin-bottom:24px}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:24px;font-size:20px;line-height:24px}
+.footer a{text-decoration:none}
+.footer a:hover{color:var(--dourado-claro)}
+.footer__col2 ul{gap:24px}
+.footer__sub{margin-top:48px}
+.footer__base{border-top:1px solid rgba(255,255,255,.3);padding:12px 0;font-size:12px;opacity:.7}
+
+/* ---------- WhatsApp flutuante ---------- */
+.wpp{position:fixed;right:24px;bottom:24px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25d366;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .2s}
+.wpp:hover{transform:scale(1.07)}
+.wpp svg{width:32px;height:32px;fill:#fff}
+
+/* ================= Responsivo ================= */
+@media (max-width:1200px){
+  .cards4{grid-template-columns:repeat(2,236px)}
+  .servicos__grid{grid-template-columns:repeat(2,minmax(0,495px))}
+  .etica__grid{grid-template-columns:repeat(3,minmax(0,328px));gap:24px}
+  .dores__cards{grid-template-columns:repeat(2,1fr)}
+  .footer__grid{grid-template-columns:1.3fr 1fr 1fr}
+  .nav__links{margin-left:24px}
+}
+@media (max-width:900px){
+  .so-mobile{display:block}
+  .so-desktop{display:none!important}
+  .topbar{display:none}
+  .header{position:sticky;top:0;background:var(--verde)}
+  .header .wrap{width:100%}
+  .nav{background:var(--verde);border-radius:0;height:58px;padding:0 24px}
+  .nav__logo img{height:28px;width:auto;filter:brightness(0) invert(1)}
+  .nav__toggle{display:flex;background:none;border:0;padding:8px;cursor:pointer;color:#fff}
+  .nav__toggle svg{width:28px;height:28px;stroke:#fff}
+  .nav__menu{position:absolute;left:0;right:0;top:58px;background:var(--verde);padding:8px 24px 24px;display:none;flex-direction:column;gap:16px;border-top:1px solid rgba(255,255,255,.15)}
+  .nav__menu.aberto{display:flex}
+  .nav__links{flex-direction:column;margin:0;max-width:none}
+  .nav__links a{color:#fff;display:block;padding:12px 0;font-size:18px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav .btn{align-self:stretch;padding:12px 24px}
+  .hero{min-height:0;text-align:center}
+  .hero__img{position:relative;top:0;width:100%;height:441px;object-position:65% top}
+  .hero::before{top:260px;height:181px;bottom:auto;width:100%;background:linear-gradient(to bottom,rgba(31,49,27,0),var(--verde))}
+  .hero .wrap{padding:0 0 80px;margin-top:-122px}
+  .marca--hero{justify-content:center;gap:10px;margin-bottom:24px}
+  .marca--hero img{width:26px;height:26px}
+  .marca--hero .marca__nome{font-size:12px;line-height:12px;width:66px;padding-bottom:4px}
+  .marca--hero .marca__sub{font-size:8px;line-height:10px;letter-spacing:4.4px;margin-top:4px}
+  .hero h1{font-size:24px;line-height:28.8px}
+  .hero__sub{font-size:16px;line-height:24px;margin:24px auto 32px}
+  .btn{min-width:229px;font-size:16px;padding:12px 24px}
+  .cenario__img{position:relative;width:100%;height:280px}
+  .cenario::after{display:none}
+  .cenario .wrap{padding:40px 0}
+  .cenario h2,.hc h2,.servicos h2,.etica h2,.cta h2,.faq h2,.quem h2{font-size:28px;line-height:1.25}
+  .cards4{grid-template-columns:1fr;max-width:354px;margin:0 auto;gap:24px}
+  .formas{padding:48px 0}
+  .dores__cards{grid-template-columns:1fr;gap:16px}
+  .hc__img{position:relative;width:100%;height:320px}
+  .hc .wrap{padding:40px 0}
+  .quem__img{position:relative;width:100%;height:360px}
+  .quem::before,.quem::after{display:none}
+  .quem .wrap{padding:40px 0}
+  .servicos__grid{grid-template-columns:1fr}
+  .servico__wm{opacity:.5}
+  .checks{justify-content:flex-start;flex-direction:column}
+  .passo{grid-template-columns:1fr;gap:8px;padding:20px 20px 20px 44px;margin-left:28px}
+  .passo p{padding-left:0;border-left:0}
+  .etica__grid{grid-template-columns:1fr;max-width:354px;margin:0 auto}
+  .cta{min-height:0}
+  .cta__img{position:relative;width:100%;height:300px;object-position:center top}
+  .cta::after{display:none}
+  .cta .wrap{padding:40px 0}
+  .faq{padding:48px 0}
+  .footer__grid{grid-template-columns:1fr;gap:40px}
+  .footer ul{font-size:16px;gap:16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.wpp{transition:none}}
+
+/* ---------- Efeitos: hover, transições, sobreposições ---------- */
+.revela{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.revela.visivel{opacity:1;transform:none}
+.cards4 .revela:nth-child(2),.servicos__grid .revela:nth-child(2),.etica__grid .revela:nth-child(2),.dores__cards .revela:nth-child(2){transition-delay:.1s}
+.cards4 .revela:nth-child(3),.servicos__grid .revela:nth-child(3),.etica__grid .revela:nth-child(3),.dores__cards .revela:nth-child(3){transition-delay:.2s}
+.cards4 .revela:nth-child(4),.servicos__grid .revela:nth-child(4),.dores__cards .revela:nth-child(4){transition-delay:.3s}
+.header{transition:background .3s,box-shadow .3s,padding .3s}
+.header.fixo{position:fixed;top:0;padding:12px 0;background:rgba(31,49,27,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 6px 20px rgba(0,0,0,.2);animation:desce .35s ease}
+.header.fixo .nav{height:64px}
+@keyframes desce{from{transform:translateY(-100%)}to{transform:none}}
+.nav__links a{position:relative;transition:color .2s}
+.nav__links a::after{content:"";position:absolute;left:4px;right:4px;bottom:2px;height:2px;background:var(--dourado);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav__links a:hover::after,.nav__links a:focus-visible::after{transform:scaleX(1)}
+.btn{box-shadow:0 0 0 rgba(197,154,75,0)}
+.btn:hover{box-shadow:0 8px 22px rgba(197,154,75,.35);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn--escuro:hover{box-shadow:0 8px 22px rgba(29,45,26,.35)}
+.forma,.beneficio,.servico,.valor,.dores__cards li,.passo{transition:transform .3s ease,box-shadow .3s ease,background .3s ease}
+.forma:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(0,0,0,.18)}
+.forma__img{overflow:hidden}
+.forma__img img{transition:transform .6s ease}
+.forma:hover .forma__img img{transform:scale(1.08)}
+.forma__img::before{content:"";position:absolute;inset:0;background:rgba(31,49,27,.25);opacity:0;transition:opacity .3s;z-index:1}
+.forma:hover .forma__img::before{opacity:1}
+.forma h3{transition:transform .3s}
+.forma:hover h3{transform:translateX(4px)}
+.beneficio:hover{transform:translateX(6px);box-shadow:0 10px 24px rgba(0,0,0,.12)}
+.beneficio img{transition:transform .3s}
+.beneficio:hover img{transform:scale(1.08) rotate(-4deg)}
+.servico:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(0,0,0,.14)}
+.servico__wm{transition:transform .5s ease,opacity .3s}
+.servico:hover .servico__wm{transform:scale(1.06) translateX(-6px)}
+.servico__ic{transition:transform .3s}
+.servico:hover .servico__ic{transform:scale(1.1)}
+.dores__cards li:hover{transform:translateY(-6px);box-shadow:inset 0 -16px 0 var(--dourado),0 12px 24px rgba(0,0,0,.25)}
+.passo:hover{background:rgba(255,255,255,.28);transform:translateX(6px)}
+.passo__n{transition:transform .3s}
+.passo:hover .passo__n{transform:translateY(-50%) scale(1.08)}
+.valor:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(0,0,0,.22)}
+.valor img{transition:transform .3s}
+.valor:hover img{transform:translateX(-50%) translateY(-4px) scale(1.06)}
+.chips li{transition:background .2s}
+.chips li:hover{background:rgba(255,255,247,.2)}
+.checks li img{transition:transform .2s}
+.checks li:hover img{transform:scale(1.2)}
+.hero__img,.quem__img,.cta__img,.hc__img,.cenario__img{transition:transform 1.2s ease}
+.cta:hover .cta__img,.quem:hover .quem__img{transform:scale(1.03)}
+.faq summary{transition:color .2s}
+.faq summary:hover{color:var(--verde)}
+.faq summary::after{transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(180deg)}
+.faq details p{animation:abre .35s ease}
+@keyframes abre{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.footer a{transition:color .2s,padding .2s}
+.footer__col2 a:hover{padding-left:6px}
+.topbar a{transition:opacity .2s}.topbar a:hover{opacity:.75}
+.wpp{animation:pulsa 2.4s ease-out infinite}
+@keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 6px 18px rgba(0,0,0,.25)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0),0 6px 18px rgba(0,0,0,.25)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 6px 18px rgba(0,0,0,.25)}}
+@media (hover:none){.forma:hover,.servico:hover,.valor:hover,.beneficio:hover,.passo:hover,.dores__cards li:hover{transform:none}}
+@media (max-width:900px){.header.fixo{position:sticky;padding:0;animation:none;background:var(--verde)}.header.fixo .nav{height:58px}}
+@media (prefers-reduced-motion:reduce){.revela{opacity:1;transform:none;transition:none}.wpp{animation:none}*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+</style>
+</head>
+<body>
+
+<!-- Top bar (desktop) -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar__info">
+      <a href="tel:+5561982209068"><img src="assets/ic-phone.svg" alt="" width="16" height="16">(61) 9 8220-9068</a>
+      <span class="topbar__sep" aria-hidden="true"></span>
+      <span><img src="assets/ic-map-pin.svg" alt="" width="16" height="16">Asa Sul, Edifício Central Build</span>
+    </div>
+    <nav class="topbar__social" aria-label="Redes sociais">
+      <a href="https://www.instagram.com/andrepachecoadv" target="_blank" rel="noopener"><img src="assets/ic-instagram.svg" alt="Instagram" width="16" height="16"></a>
+    </nav>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="wrap">
+    <nav class="nav" aria-label="Principal">
+      <a class="nav__logo" href="#topo" aria-label="André Pacheco Advocacia - início"><img src="assets/logo-nav.svg" alt="André Pacheco Advocacia" width="159" height="40"></a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <div class="nav__menu" id="menu" style="display:contents">
+        <ul class="nav__links">
+          <li><a href="#quem-sou">Quem sou</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#atendimento">Atendimento</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn js-wpp" href="#" target="_blank" rel="noopener">Agendar consultoria</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="topo">
+<!-- 1. Hero -->
+<section class="hero">
+  <img class="hero__img" src="assets/hero-portrait.png" alt="André Pacheco, advogado especialista em Direito Canábico" fetchpriority="high">
+  <div class="wrap">
+    <div class="marca marca--hero">
+      <img src="assets/logo-badge.svg" alt="" width="64" height="64">
+      <div><span class="marca__nome">André Pacheco</span><span class="marca__sub">Advocacia</span></div>
+    </div>
+    <h1>Acesso legal ao tratamento com <em>Cannabis</em>, com segurança jurídica e orientação especializada</h1>
+    <p class="hero__sub">Orientação jurídica para quem trata a cannabis como o que ela é: <strong>saúde.</strong></p>
+    <a class="btn js-wpp" href="#" target="_blank" rel="noopener">Entender o meu caso</a>
+  </div>
+</section>
+
+<!-- 2. Cenário -->
+<section class="cenario" aria-labelledby="t-cenario">
+  <img class="cenario__img" src="assets/cenario.png" alt="Flores de cannabis medicinal em um pote de vidro" loading="lazy">
+  <div class="wrap">
+    <p class="eyebrow">Cenário no Brasil hoje</p>
+    <h2 class="revela" id="t-cenario">Regulação da cannabis medicinal: o que diz a lei</h2>
+    <div class="cenario__txt">
+      <p>No Brasil, o uso medicinal da cannabis não é proibido quando há prescrição médica. A legislação e o próprio poder judiciário já reconhecem o direito do paciente ao acesso terapêutico, inclusive com possibilidade de proteção legal quando necessária.</p>
+      <p>No entanto, ainda não existe regulamentação administrativa clara para todas as formas de acesso. O cultivo individual é o ponto mais sensível, e é justamente nele que surgem dúvidas, inseguranças e riscos jurídicos.</p>
+      <p>O <strong>direito à saúde é constitucional</strong>. Mas, para exercê-lo com tranquilidade e segurança, muitas vezes é <strong>indispensável orientação jurídica especializada.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Formas de acesso -->
+<section class="formas" aria-labelledby="t-formas">
+  <div class="wrap">
+    <h2 class="revela" id="t-formas">Conheça as formas de acesso legal</h2>
+    <p class="formas__intro">É importante ressaltar que todas estas formas de acesso exigem prescrição médica.</p>
+    <ul class="cards4" style="list-style:none;padding:0;margin:0">
+      <li class="forma revela"><div class="forma__img"><img src="assets/acesso-farmacias.png" alt="" loading="lazy"><h3>Farmácias</h3></div><p>Compra com prescrição médica, sendo a via mais rápida de acesso.</p></li>
+      <li class="forma revela"><div class="forma__img"><img src="assets/acesso-importacao.png" alt="" loading="lazy"><h3>Importação</h3></div><p>Importação de cannabis para uso pessoal com autorização da Anvisa.</p></li>
+      <li class="forma revela"><div class="forma__img"><img src="assets/acesso-associacoes.png" alt="" loading="lazy"><h3>Associações</h3></div><p>Filiação a associações autorizadas para cultivo e produção de derivados.</p></li>
+      <li class="forma revela"><div class="forma__img"><img src="assets/acesso-autocultivo.png" alt="" loading="lazy"><h3>Auto cultivo</h3></div><p>Produção doméstica do próprio medicamento, com autonomia e menor custo.</p></li>
+    </ul>
+    <a class="btn js-wpp" href="#" target="_blank" rel="noopener">Entender o meu caso</a>
+  </div>
+</section>
+
+<!-- 4. Associações (presente só no frame Mobile do Figma) -->
+<section class="assoc so-mobile" aria-labelledby="t-assoc">
+  <div class="wrap">
+    <h2 id="t-assoc">Conheça algumas associações</h2>
+    <p>Conheça o trabalho destas associações pioneiras no acesso à cannabis medicinal no Brasil</p>
+    <ul class="assoc__logos">
+      <li><img src="assets/assoc-abrapango.png" alt="Abrapango" loading="lazy"></li>
+      <li><img src="assets/assoc-flordavida.png" alt="Flor da Vida" loading="lazy"></li>
+      <li><img src="assets/assoc-santacannabis.png" alt="Santa Cannabis" loading="lazy"></li>
+      <li><img src="assets/assoc-apepi.png" alt="Apepi" loading="lazy"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5. Dores / Caminho legal -->
+<section class="dores" aria-labelledby="t-dores">
+  <img class="dores__bg" src="assets/dores-bg.png" alt="" loading="lazy">
+  <div class="wrap">
+    <p class="eyebrow">Existe um caminho legal</p>
+    <h2 class="revela" id="t-dores">Você não está sozinho nessa jornada.</h2>
+    <p class="dores__intro">Buscar tratamento com cannabis medicinal ainda gera dúvidas e inseguranças. Muitos sabem que precisam, mas não conhecem o caminho mais seguro. Talvez você esteja enfrentando algo como:</p>
+    <ul class="dores__cards">
+      <li class="revela">Urgência por conta de uma condição clínica delicada</li>
+      <li class="revela">Dúvidas sobre o que a lei realmente permite</li>
+      <li class="revela">Insegurança jurídica e falta de informação clara</li>
+      <li class="revela">Medo de ter o tratamento interrompido</li>
+    </ul>
+    <p class="dores__nota">São dores comuns de quem busca tratar a saúde com responsabilidade. A boa notícia é que existe proteção jurídica possível: o <strong>Habeas Corpus Preventivo.</strong></p>
+  </div>
+</section>
+
+<!-- 6. Benefícios do HC -->
+<section class="hc" aria-labelledby="t-hc">
+  <img class="hc__img" src="assets/hc-imagem.png" alt="Folha de cannabis sobre base de madeira ao lado de um martelo de juiz" loading="lazy">
+  <div class="wrap">
+    <div class="hc__col">
+      <p class="eyebrow">Importância de ter o respaldo legal</p>
+      <h2 class="revela" id="t-hc">Quais são os benefícios de impetrar o Habeas Corpus?</h2>
+      <p class="hc__intro">O Habeas Corpus Preventivo garante segurança jurídica ao paciente, protege seu tratamento, é a ferramenta que garante maior autonomia e tranquilidade para cultivar.</p>
+      <ul class="hc__lista">
+        <li class="beneficio revela"><img src="assets/ic-coracao.svg" alt="" width="64" height="64"><div><h3>Continuidade terapêutica</h3><p>Respaldo judicial para proteger o cultivo e dar estabilidade ao tratamento individual.</p></div></li>
+        <li class="beneficio revela"><img src="assets/ic-dolar.svg" alt="" width="64" height="64"><div><h3>Redução real de custos</h3><p>Cultivar com amparo judicial reduz o custo do tratamento e amplia a autonomia do paciente.</p></div></li>
+        <li class="beneficio revela"><img src="assets/ic-escudo.svg" alt="" width="64" height="64"><div><h3>Blindagem jurídica do cultivo</h3><p>A via mais segura hoje para resguardar o paciente contra apreensão e criminalização do cultivo medicinal individual.</p></div></li>
+      </ul>
+      <a class="btn btn--escuro js-wpp" href="#" target="_blank" rel="noopener">Entender meu caso</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Quem sou -->
+<section class="quem" id="quem-sou" aria-labelledby="t-quem">
+  <img class="quem__img" src="assets/andre-quemsou.png" alt="André Pacheco em seu escritório" loading="lazy">
+  <div class="wrap">
+    <div class="quem__col">
+      <p class="quem__oi">Muito prazer, me chamo</p>
+      <h2 class="revela" id="t-quem">André Pacheco</h2>
+      <div class="quem__txt">
+        <p>Advogado especializado em <strong>Direito Canábico</strong>, com atuação estratégica em medidas judiciais voltadas à proteção do cultivo e ao acesso ao tratamento com cannabis medicinal. Atuo com assessoria jurídica para pacientes, pesquisadores, associações e empresas do setor.</p>
+        <p>Atualmente, exerço a função de diretor jurídico da <strong>ABRAPANGO</strong>, com formação em compliance, contratos e gestão de riscos, atuando na regulação do mercado canábico e em estruturas jurídicas sensíveis.</p>
+      </div>
+      <ul class="chips"><li>Atendimento humanizado</li><li>Anos de experiência</li><li>Segurança Jurídica Real</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Serviços -->
+<section class="servicos" id="servicos" aria-labelledby="t-serv">
+  <div class="wrap">
+    <p class="eyebrow">Serviços</p>
+    <h2 class="revela" id="t-serv">Como posso te ajudar juridicamente</h2>
+    <p class="servicos__intro">Serviços jurídicos focados em garantir sua liberdade, segurança e autonomia terapêutica, com estratégia individualizada.</p>
+    <ul class="servicos__grid">
+      <li class="servico revela"><img class="servico__wm" src="assets/wm-alerta.svg" alt=""><div class="servico__ic"><img src="assets/ic-alert-octagon.svg" alt=""></div><h3>Situação urgente</h3><p>Fui abordado, preso ou estou enfrentando problemas relacionados ao meu tratamento.</p></li>
+      <li class="servico revela"><img class="servico__wm" src="assets/wm-planta.svg" alt=""><div class="servico__ic"><img src="assets/ic-archive.svg" alt=""></div><h3>Garantir meu cultivo</h3><p>Preciso de autorização judicial para cultivar minha própria medicação.</p></li>
+      <li class="servico revela"><img class="servico__wm" src="assets/wm-lupa.svg" alt=""><div class="servico__ic"><img src="assets/ic-search.svg" alt=""></div><h3>Análise do meu caso</h3><p>Quero entender melhor meus direitos e qual é o melhor caminho jurídico.</p></li>
+      <li class="servico revela"><img class="servico__wm" src="assets/wm-balanca.svg" alt=""><div class="servico__ic"><img src="assets/ic-book-open.svg" alt=""></div><h3>Acompanhamento jurídico</h3><p>Já possuo um processo e preciso de suporte jurídico contínuo.</p></li>
+    </ul>
+    <ul class="checks">
+      <li><img src="assets/ic-check.svg" alt="">Análise do meu caso</li>
+      <li><img src="assets/ic-check.svg" alt="">Estratégia personalizada</li>
+      <li><img src="assets/ic-check.svg" alt="">Atuação em tribunais superiores</li>
+      <li><img src="assets/ic-check.svg" alt="">Suporte jurídico contínuo</li>
+    </ul>
+    <a class="btn btn--escuro js-wpp" href="#" target="_blank" rel="noopener">Entender meu caso</a>
+  </div>
+</section>
+
+<!-- 9. Como funciona o atendimento -->
+<section class="atend" id="atendimento" aria-labelledby="t-atend">
+  <img class="atend__bg" src="assets/atendimento-bg.png" alt="" loading="lazy">
+  <div class="wrap">
+    <p class="eyebrow">Passo a passo</p>
+    <h2 class="revela" id="t-atend">Como funciona o atendimento</h2>
+    <p class="atend__intro">Um processo simples e transparente para garantir seu acesso ao tratamento.</p>
+    <ol class="passos">
+      <li class="passo revela"><span class="passo__n">01</span><h3>Consultoria jurídica</h3><p>Conversa com o advogado para entender sua situação, histórico médico e necessidades. O objetivo é que você saia com respostas claras sobre a viabilidade real do seu caso.</p></li>
+      <li class="passo revela"><span class="passo__n">02</span><h3>Análise técnica + parecer jurídico</h3><p>Reunião e avaliação profunda dos seus documentos e elaboração de parecer jurídico que orienta toda a estratégia. O objetivo aqui é a segurança antes mesmo de judicializar a questão.</p></li>
+      <li class="passo revela"><span class="passo__n">03</span><h3>Protocolo de Habeas Corpus</h3><p>Montagem da petição com todos os fundamentos jurídicos e provas, e protocolo no tribunal competente.</p></li>
+      <li class="passo revela"><span class="passo__n">04</span><h3>Defesa ativa e acompanhamento</h3><p>Monitoramento de cada movimentação e atuação em caso de urgência: apreensão, denúncia, abordagem indevida.</p></li>
+      <li class="passo revela"><span class="passo__n">05</span><h3>Suporte jurídico contínuo</h3><p>Após a decisão, você continua com acompanhamento: dúvidas, limites do HC, renovação futura e condutas seguras.</p></li>
+    </ol>
+    <a class="btn js-wpp" href="#" target="_blank" rel="noopener">Entender meu caso</a>
+  </div>
+</section>
+
+<!-- 10. Atuação ética -->
+<section class="etica" aria-labelledby="t-etica">
+  <img class="etica__bg" src="assets/etica-bg.svg" alt="" loading="lazy">
+  <div class="wrap">
+    <p class="etica__eyebrow">Não se preocupe</p>
+    <h2 class="revela" id="t-etica">Atuação ética e responsável</h2>
+    <p class="etica__intro">O trabalho é conduzido com rigor técnico, responsabilidade legal e respeito à história de cada paciente.</p>
+    <ul class="etica__grid">
+      <li class="valor revela"><img src="assets/ic-etica-sigilo.svg" alt=""><h3>Sigilo Profissional Garantido</h3><p>Total confidencialidade nas informações compartilhadas, com respeito máximo à sua privacidade.</p></li>
+      <li class="valor revela"><img src="assets/ic-etica-atualizacao.svg" alt=""><h3>Atualização jurídica constante</h3><p>Acompanhamento contínuo das mudanças na legislação para oferecer sempre as melhores orientações.</p></li>
+      <li class="valor revela"><img src="assets/ic-etica-humanizado.svg" alt=""><h3>Atendimento humanizado</h3><p>Entendemos a urgência e a sensibilidade do seu caso. Cada paciente é tratado com empatia e dedicação.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 11. Depoimentos: OCULTO até chegarem depoimentos reais (no Figma estão com Lorem ipsum) -->
+<section class="depo" hidden aria-hidden="true"></section>
+
+<!-- 12. CTA final -->
+<section class="cta" aria-labelledby="t-cta">
+  <img class="cta__img" src="assets/cta-andre.png" alt="André Pacheco em sua mesa de trabalho" loading="lazy">
+  <div class="wrap">
+    <h2 class="revela" id="t-cta">Dê o próximo passo com segurança jurídica</h2>
+    <p>Cada caso é único. A consultoria é o primeiro passo para entender quais caminhos legais se aplicam à sua situação.</p>
+    <a class="btn js-wpp" href="#" target="_blank" rel="noopener">Agendar consultoria</a>
+  </div>
+</section>
+
+<!-- 13. FAQ (só a 1ª pergunta tem resposta no Figma; as demais ficam ocultas até receber o texto) -->
+<section class="faq" aria-labelledby="t-faq">
+  <div class="wrap">
+    <h2 class="revela" id="t-faq">Perguntas frequentes</h2>
+    <details open>
+      <summary>O que é cannabis medicinal?</summary>
+      <p>Cannabis medicinal é o uso terapêutico da planta Cannabis sativa e de seus derivados para auxiliar no tratamento de diversas condições de saúde, sempre com prescrição e acompanhamento médico.</p>
+      <p>Seus principais compostos ativos são os canabinoides, como o CBD (canabidiol) e o THC (tetrahidrocanabinol), que interagem com o sistema endocanabinoide do corpo humano, responsável por regular funções como dor, sono, humor, apetite e inflamação.</p>
+      <p>Diferente do uso recreativo, a cannabis medicinal tem finalidade clínica, com dosagem controlada, indicação específica e acompanhamento profissional, buscando melhorar a qualidade de vida do paciente de forma segura e responsável.</p>
+    </details>
+    <!-- PENDENTE (sem resposta no Figma):
+      O que são canabinoides ou fitocanabinoides? | Quais condições podem ser tratadas com cannabis medicinal? |
+      A cannabis medicinal pode causar overdose? | Posso substituir meus medicamentos convencionais pela cannabis medicinal? |
+      O tratamento com cannabis medicinal causa dependência? | Quais são os efeitos colaterais do uso de Cannabis Medicinal? |
+      Quais são as formas de administração de produtos à base de cannabis? | Posso dirigir enquanto estou em tratamento com cannabis medicinal? |
+      Como encontro a dosagem ideal? | O plano de saúde cobre o tratamento com cannabis medicinal? |
+      Posso viajar com meus medicamentos de cannabis? | Como me tornar associado da Abrapango e acessar os produtos? -->
+  </div>
+</section>
+</main>
+
+<!-- 14. Footer -->
+<footer class="footer" id="contato">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="marca">
+        <img src="assets/logo-badge.svg" alt="" width="64" height="64">
+        <div><span class="marca__nome">André Pacheco</span><span class="marca__sub">Advocacia</span></div>
+      </div>
+      <nav class="footer__col2" aria-label="Rodapé">
+        <ul>
+          <li><a href="#quem-sou">Quem sou eu</a></li>
+          <li><a href="#atendimento">Atendimento</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a class="js-wpp" href="#" target="_blank" rel="noopener">(61) 9 8220-9068</a></li>
+          <li><a href="https://www.instagram.com/andrepachecoadv" target="_blank" rel="noopener">@andrepachecoadv</a></li>
+          <li>Asa Sul, Edifício Central Build</li>
+        </ul>
+        <h3 class="footer__sub">Links</h3>
+        <ul>
+          <li><a href="https://www.abrapango.ong" target="_blank" rel="noopener">www.abrapango.ong</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer__base"><div class="wrap">© <span id="ano">2026</span> André Pacheco Advocacia. Todos os direitos reservados.</div></div>
+</footer>
+
+<a class="wpp js-wpp" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 9.9 10 5.2 16 5.2s10.9 4.7 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+(function(){
+  // WhatsApp: número único do site + mensagem com saudação conforme o horário de quem clica
+  var WPP_NUMERO = "5561982209068";
+  function saudacao(){ var h = new Date().getHours(); return h < 12 ? "bom dia" : (h < 18 ? "boa tarde" : "boa noite"); }
+  function linkWpp(){ return "https://wa.me/" + WPP_NUMERO + "?text=" + encodeURIComponent("Olá, " + saudacao() + "! Gostaria de fazer um orçamento."); }
+  var botoes = document.querySelectorAll(".js-wpp");
+  botoes.forEach(function(a){
+    a.href = linkWpp();
+    // atualiza na hora do clique (a página pode ficar aberta de manhã até a noite)
+    a.addEventListener("click", function(){ a.href = linkWpp(); });
+  });
+
+  // Header fixo e compacto ao rolar (desktop)
+  var header = document.querySelector(".header");
+  function onScroll(){ header.classList.toggle("fixo", window.scrollY > 140); }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+  // Animação de entrada ao rolar
+  var alvos = document.querySelectorAll(".revela");
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("visivel"); io.unobserve(e.target); } }); }, {threshold:.12, rootMargin:"0px 0px -40px 0px"});
+    alvos.forEach(function(el){ io.observe(el); });
+  } else { alvos.forEach(function(el){ el.classList.add("visivel"); }); }
+
+  // Menu mobile
+  var btn = document.querySelector(".nav__toggle"), menu = document.getElementById("menu");
+  var mq = window.matchMedia("(max-width:900px)");
+  function sync(){ menu.style.display = mq.matches ? "" : "contents"; if(!mq.matches){ menu.classList.remove("aberto"); btn.setAttribute("aria-expanded","false"); } }
+  (mq.addEventListener ? mq.addEventListener("change", sync) : mq.addListener(sync)); sync();
+  btn.addEventListener("click", function(){
+    var aberto = menu.classList.toggle("aberto");
+    btn.setAttribute("aria-expanded", aberto); btn.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+  });
+  menu.addEventListener("click", function(e){ if(e.target.closest("a") && mq.matches){ menu.classList.remove("aberto"); btn.setAttribute("aria-expanded","false"); } });
+
+  document.getElementById("ano").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
