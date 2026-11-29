@@ -367,6 +367,17 @@ h1,h2,h3{margin:0;font-weight:700}
 @media (hover:none){.forma:hover,.servico:hover,.valor:hover,.beneficio:hover,.passo:hover,.dores__cards li:hover{transform:none}}
 @media (max-width:900px){.header.fixo{position:sticky;padding:0;animation:none;background:var(--verde)}.header.fixo .nav{height:58px}}
 @media (prefers-reduced-motion:reduce){.revela{opacity:1;transform:none;transition:none}.wpp{animation:none}*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* ---------- Ajustes de camadas e telas largas ---------- */
+.dores__bg,.atend__bg,.cenario__img,.cta__img,.quem__img,.hc__img,.hero__img{z-index:0}
+.atend::before,.atend::after,.dores::before,.dores::after,.cta::after,.cenario::after{z-index:1}
+.atend .wrap,.dores .wrap,.cta .wrap,.cenario .wrap,.hc .wrap{z-index:2}
+.footer__grid{align-items:start}
+@media (min-width:901px){
+  .hero{--il:max(151px,calc((100vw - 1440px)/2 + 151px))}
+  .hero__img{left:var(--il);width:auto}
+  .hero::before{width:calc(var(--il) + 765px);background:linear-gradient(to right,var(--verde) 0,var(--verde) var(--il),rgba(31,49,27,0) 100%)}
+}
 </style>
 </head>
 <body>
