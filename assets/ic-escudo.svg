@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 482736">
+<circle id="Ellipse 10" cx="32" cy="32" r="32" fill="#C59A4B"/>
+<g id="pocket">
+<path id="Vector" d="M21.6 20H42.4C43.0896 20 43.7509 20.2927 44.2385 20.8136C44.7261 21.3345 45 22.0411 45 22.7778V31.1111C45 34.7947 43.6304 38.3274 41.1924 40.932C38.7544 43.5367 35.4478 45 32 45C30.2928 45 28.6023 44.6408 27.0251 43.9428C25.4479 43.2448 24.0148 42.2217 22.8076 40.932C20.3696 38.3274 19 34.7947 19 31.1111V22.7778C19 22.0411 19.2739 21.3345 19.7615 20.8136C20.2491 20.2927 20.9104 20 21.6 20Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_2" d="M26.6667 29.3333L32 34.6667L37.3333 29.3333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</g>
+</svg>
